@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — تطبيق «تلاوة القرآن»</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق «تلاوة القرآن»: لا يجمع التطبيق أي بيانات شخصية، ولا إعلانات، ولا تتبع.">
+<meta name="color-scheme" content="light dark">
+<style>
+  :root {
+    --navy: #0D2C54;
+    --blue: #1F5FAE;
+    --sky: #E6F0FC;
+    --sky-border: #A9C6EE;
+    --bg: #F5F8FD;
+    --surface: #FFFFFF;
+    --ink: #14213D;
+    --muted: #4A5A73;
+    --border: #DCE6F3;
+    --accent: #1F5FAE;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0A1426;
+      --surface: #13233D;
+      --ink: #E8EEF8;
+      --muted: #AEBBD0;
+      --border: #2C4468;
+      --sky: #182D4D;
+      --sky-border: #2C4468;
+      --accent: #8DB6F2;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", "Noto Sans Arabic", "Geeza Pro", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.9;
+  }
+  header {
+    background: linear-gradient(160deg, var(--navy) 0%, #163E73 100%);
+    color: #fff;
+    padding: 56px 20px 88px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 20% 30%, rgba(255,255,255,.07) 0 2px, transparent 3px),
+      radial-gradient(circle at 70% 60%, rgba(255,255,255,.06) 0 2px, transparent 3px);
+    background-size: 46px 46px, 62px 62px;
+    pointer-events: none;
+  }
+  .badge {
+    width: 72px; height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 20px;
+    background: rgba(255,255,255,.12);
+    border: 1px solid rgba(255,255,255,.25);
+    display: grid; place-items: center;
+    position: relative;
+  }
+  .badge svg { width: 38px; height: 38px; }
+  header h1 { margin: 0 0 6px; font-size: clamp(26px, 5vw, 36px); line-height: 1.4; position: relative; }
+  header p { margin: 0; opacity: .85; position: relative; }
+  main {
+    max-width: 780px;
+    margin: -56px auto 0;
+    padding: 0 16px 40px;
+    position: relative;
+  }
+  .summary {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px 24px;
+    box-shadow: 0 10px 30px rgba(13,44,84,.10);
+    display: flex;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  .summary .icon {
+    flex: none;
+    width: 44px; height: 44px;
+    border-radius: 12px;
+    background: var(--sky);
+    border: 1px solid var(--sky-border);
+    display: grid; place-items: center;
+    color: var(--accent);
+  }
+  .summary h2 { margin: 0 0 4px; font-size: 20px; }
+  .summary p { margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+  .chip {
+    font-size: 14px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    background: var(--sky);
+    border: 1px solid var(--sky-border);
+    color: var(--accent);
+    line-height: 1.7;
+  }
+  section {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 22px 24px;
+    margin-top: 16px;
+  }
+  section h2 {
+    margin: 0 0 10px;
+    font-size: 20px;
+    color: var(--accent);
+    display: flex; align-items: center; gap: 10px;
+  }
+  section h2 .num {
+    flex: none;
+    width: 30px; height: 30px;
+    border-radius: 9px;
+    background: var(--sky);
+    border: 1px solid var(--sky-border);
+    display: grid; place-items: center;
+    font-size: 15px;
+  }
+  section p { margin: 0 0 12px; }
+  section p:last-child { margin-bottom: 0; }
+  ul.perms { list-style: none; margin: 0 0 12px; padding: 0; }
+  ul.perms li {
+    padding: 12px 14px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    margin-bottom: 8px;
+  }
+  ul.perms strong { color: var(--ink); }
+  a { color: var(--accent); text-underline-offset: 3px; }
+  .ltr { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+  footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 14px;
+    padding: 8px 16px 40px;
+  }
+  @media (max-width: 520px) {
+    body { font-size: 16px; }
+    .summary, section { padding: 18px; border-radius: 14px; }
+    .summary { flex-direction: column; }
+  }
+  @media print {
+    header { background: none; color: var(--ink); padding: 20px; }
+    main { margin-top: 0; }
+    .summary, section { box-shadow: none; break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 3l7 3v5c0 4.5-3 8.4-7 10-4-1.6-7-5.5-7-10V6l7-3z"/>
+      <path d="M9 12l2 2 4-4"/>
+    </svg>
+  </div>
+  <h1>سياسة الخصوصية</h1>
+  <p>تطبيق «تلاوة القرآن» · آخر تحديث: <time datetime="2026-12-05">5 ديسمبر 2026</time></p>
+</header>
+
+<main>
+
+  <div class="summary">
+    <div class="icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 018 0v4"/>
+      </svg>
+    </div>
+    <div>
+      <h2>باختصار</h2>
+      <p>لا يجمع تطبيق «تلاوة القرآن» أي بيانات شخصية، ولا يطلب حساباً، ولا يعرض إعلانات، ولا يحوي أدوات تحليل أو تتبع أو تقارير أعطال.</p>
+      <div class="chips">
+        <span class="chip">بلا حساب</span>
+        <span class="chip">بلا إعلانات</span>
+        <span class="chip">بلا تتبع</span>
+        <span class="chip">الصوت لا يغادر هاتفك</span>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <h2><span class="num">1</span>ما يُحفظ على هاتفك</h2>
+    <p>يحفظ التطبيق في مجلده الخاص على هاتفك فقط: آخر صفحة قرأتها، والعلامات، والآيات المفضلة، والإعدادات، وحالة الإخفاء للحفظ، والقارئ الذي اخترته، وقائمة القراء، والتلاوات التي نزّلتها، والورد اليومي والأيام التي أتممته فيها ووقت تذكيره.</p>
+    <p>لا يُرسل شيء من ذلك إلى أي جهة، ولا إلينا. النسخ الاحتياطي التلقائي إلى السحابة معطّل. تُحذف هذه البيانات كلها عند حذف التطبيق، ويمكنك حذف التلاوات المنزّلة من قائمة التلاوات.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>الاتصال بالإنترنت</h2>
+    <p>المصحف والتفسير ومعاني الكلمات داخل التطبيق، وتعمل دون إنترنت.</p>
+    <p>يتصل التطبيق بموقع <span class="ltr">MP3Quran (mp3quran.net)</span> وحده، وفقط حين تطلب ذلك: عند فتح قائمة القراء أو تحديثها، أو الاستماع إلى تلاوة غير منزّلة، أو تنزيل سورة. الاتصال مشفّر دائماً.</p>
+    <p>لا يرسل التطبيق في هذه الطلبات أي معلومة عنك. لكن الموقع، كأي موقع على الإنترنت، يرى عنوان IP الخاص بجهازك وما طلبته من ملفات. ويخضع ذلك لسياسة خصوصية الموقع: <a class="ltr" href="https://www.mp3quran.net/ar/privacy" rel="noopener noreferrer" target="_blank">https://www.mp3quran.net/ar/privacy</a></p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>التسميع بالصوت</h2>
+    <p>حين تضغط «سمّع بصوتك» أثناء الحفظ، يستمع التطبيق إلى الميكروفون ليقارن تلاوتك بالآية المخفية، ويُظهرها حين تقرؤها كاملة صحيحة. يُعالَج الصوت على هاتفك بنموذج تعرّف موجود داخل التطبيق، دون أي اتصال بالإنترنت.</p>
+    <p>لا يُحفظ صوتك ولا ما سُمع منه، ولا يُرسل إلى أي جهة ولا إلينا. يبقى كل مقطع في ذاكرة الهاتف لحظة التعرّف عليه ثم يُمحى.</p>
+    <p>يتوقف الاستماع حين تضغط «إيقاف»، أو تظهر آيات الصفحة كلها، أو تغادر التطبيق. ولا يُطلب إذن الميكروفون إلا عند أول استخدام، ويمكنك سحبه من إعدادات الهاتف متى شئت، ويبقى الإخفاء اليدوي يعمل دونه.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>الأذونات</h2>
+    <ul class="perms">
+      <li><strong>الإنترنت ومعرفة حالة الاتصال:</strong> للتلاوات فقط، كما سبق. الثاني تضيفه مكتبة تشغيل الصوت لتعرف هل الاتصال متاح، ولا يكشف شيئاً عنك.</li>
+      <li><strong>التشغيل في الخلفية وإبقاء الجهاز يعمل وإشعار الوسائط:</strong> لتستمر التلاوة والشاشة مطفأة، ولتتحكم بها من الإشعار.</li>
+      <li><strong>الإشعارات (يطلبها أندرويد 13 وما بعده) والعلم بإعادة تشغيل الهاتف والمنبّه الدقيق:</strong> للتذكير اليومي بالورد فقط، ليصلك في وقته، ولا يُطلب إذن الإشعارات إلا حين تفعّل التذكير. يعمل التذكير على هاتفك بمنبّه أندرويد دون أي اتصال بالإنترنت، ولا يصلك إن أتممت وردك قبل وقته، ويمكنك إيقافه متى شئت.</li>
+      <li><strong>الميكروفون:</strong> للتسميع بالصوت فقط، كما سبق، وحين تبدؤه أنت.</li>
+    </ul>
+    <p>لا يطلب التطبيق الموقع ولا جهات الاتصال ولا الصور ولا ملفات الهاتف.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>الأطفال</h2>
+    <p>التطبيق مناسب لجميع الأعمار، ولا يجمع بيانات من أحد، صغيراً كان أو كبيراً.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>التواصل معنا</h2>
+    <p>لأي سؤال أو ملاحظة راسلنا على: <a class="ltr" href="mailto:helal441994@gmail.com">helal441994@gmail.com</a>. حين تراسلنا يصلنا ما تكتبه وعنوان بريدك فقط، ولا نستعملهما إلا للرد عليك.</p>
+    <p>«راسلنا» و«مشاركة التطبيق» و«تقييم التطبيق» في الإعدادات تفتح تطبيق البريد أو المشاركة أو متجر Google Play على هاتفك، ولا يرسل التطبيق نفسه شيئاً. وما ترسله بعدها يخضع لذلك التطبيق.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>التغييرات</h2>
+    <p>أي تغيير في هذه السياسة يُكتب هنا مع تاريخه قبل أن يعمل به التطبيق. وإن احتاجت ميزة مستقبلاً إلى إرسال شيء من بياناتك، فلن يحدث ذلك إلا بعد أن تُخبَر به وتوافق عليه.</p>
+  </section>
+
+</main>
+
+<footer>
+  تطبيق «تلاوة القرآن» · هذه الصفحة مطابقة لصفحة «سياسة الخصوصية» داخل التطبيق
+</footer>
+
+</body>
+</html>
